@@ -1,4 +1,3 @@
-# Calculator repository
 ## To-do lists:
 * Affordability Calculator:
 * Annuity Calculator:
