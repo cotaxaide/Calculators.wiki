@@ -1,4 +1,4 @@
 ## To-do lists:
-* Affordability Calculator:
-* Annuity Calculator:
-* Estimated Tax Worksheet:
+* Affordability Calculator
+* Annuity Calculator
+* Estimated Tax Worksheet
